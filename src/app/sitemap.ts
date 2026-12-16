@@ -35,6 +35,7 @@ const routes = [
   "actividadecientificajoelho",
   "marcar-consulta",
   "videos",
+  "faq",
 ];
 
 // Rotas EN traduzidas (acrescentar à medida que se traduzem).

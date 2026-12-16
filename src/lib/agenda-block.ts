@@ -3,7 +3,9 @@
 export type BlockTipo = 'Presencial' | 'Vídeo' | 'all';
 
 export const AGENDA_BLOCKS: { from: string; to: string; tipo: BlockTipo; motivo: string }[] = [
-  // Agenda aberta — sem bloqueios ativos.
+  // Natal e Ano Novo — sem consultas (presencial e vídeo)
+  { from: '2026-12-23', to: '2026-12-25', tipo: 'all', motivo: 'ferias' },
+  { from: '2026-12-29', to: '2026-12-31', tipo: 'all', motivo: 'ferias' },
   // Para fechar a agenda num período, adicionar uma entrada (datas ISO, inclusivas). Exemplo:
   // { from: '2026-08-15', to: '2026-08-29', tipo: 'all', motivo: 'ferias' },
 ];

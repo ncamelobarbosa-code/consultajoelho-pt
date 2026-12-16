@@ -173,6 +173,32 @@ export async function POST(req: NextRequest) {
       },
     });
 
+    // Notificar o Dr. por email (cópia pessoal), além do registo na Sheet + Make.
+    // Não-bloqueante: uma falha no email nunca invalida a marcação já registada.
+    try {
+      const dataPT = dataConsulta.split('-').reverse().join('/');
+      await fetch('https://formspree.io/f/mpqganlp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          _subject: `📅 Nova marcação — ${nome} — ${dataPT} (${periodo})`,
+          _cc: 'ncamelobarbosa@gmail.com',
+          tipo_pedido: 'MARCAÇÃO DE CONSULTA (website)',
+          nome,
+          data_nascimento: dataNascimento || '(não indicado)',
+          numero_sns: numeroSNS || '(não indicado)',
+          telefone,
+          email,
+          tipo,
+          data: `${diaSemana}, ${dataPT} · ${periodo} · ${HORA_POR_PERIODO[periodo]}`,
+          local,
+          motivo: motivo || '(não indicado)',
+        }),
+      });
+    } catch (e) {
+      console.error('[marcar-consulta] notify email', e instanceof Error ? e.message : e);
+    }
+
     return NextResponse.json({ success: true, local, diaSemana, periodo, data: dataFormatada, hora: HORA_POR_PERIODO[periodo] });
   } catch (e) {
     const msg = e instanceof Error ? e.message : 'Erro desconhecido.';
