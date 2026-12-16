@@ -1,6 +1,6 @@
 {
   "slug": "menisco",
-  "atualizado": "2026-11-13",
+  "atualizado": "2026-12-16",
   "revistoPor": "Dr. Nuno Camelo",
   "referencias": [
     {
@@ -134,6 +134,50 @@
       "pmid": "39189111",
       "doi": "10.1002/ksa.12441",
       "resumoPt": "Dez estudos, 595 doentes com sutura isolada do menisco interno em joelhos estáveis. Cerca de 1 em cada 4 suturas falhou, em média ao fim de 2 anos e pouco, embora a função do joelho no final fosse boa. Os autores recomendam que o doente seja informado deste risco antes da cirurgia."
+    },
+    {
+      "id": "costa2022alcabalde",
+      "autores": "Costa GG, Grassi A, Zocco G, Graceffa A, Lauria M, Fanzone G, et al.",
+      "titulo": "What Is the Failure Rate After Arthroscopic Repair of Bucket-Handle Meniscal Tears? A Systematic Review and Meta-analysis.",
+      "revista": "The American Journal of Sports Medicine",
+      "ano": 2022,
+      "tipo": "Meta-análise",
+      "pmid": "34161741",
+      "doi": "10.1177/03635465211015425",
+      "resumoPt": "Trinta e oito estudos sobre sutura de roturas em asa de balde. A maioria das suturas resultou; falharam mais do que as roturas simples, e o risco de falha foi maior no menisco interno e quando a sutura foi feita isoladamente, sem reconstrução do LCA."
+    },
+    {
+      "id": "krivicich2022raiz",
+      "autores": "Krivicich LM, Kunze KN, Parvaresh KC, Jan K, DeVinney A, Vadhera A, et al.",
+      "titulo": "Comparison of Long-term Radiographic Outcomes and Rate and Time for Conversion to Total Knee Arthroplasty Between Repair and Meniscectomy for Medial Meniscus Posterior Root Tears: A Systematic Review and Meta-analysis.",
+      "revista": "The American Journal of Sports Medicine",
+      "ano": 2022,
+      "tipo": "Meta-análise",
+      "pmid": "34251898",
+      "doi": "10.1177/03635465211017514",
+      "resumoPt": "Roturas da raiz posterior do menisco interno, seguidas em média 5 a 7 anos. A artrose progrediu em 22% dos doentes com reinserção da raiz contra 66% após meniscectomia, e a conversão para prótese foi de cerca de 10% contra 36%. Os autores recomendam considerar a reparação quando o desgaste ainda não é grave."
+    },
+    {
+      "id": "allende2025horizontal",
+      "autores": "Allende F, Dzidzishvili L, Garcia JR, Ayala SG, Mowers C, Sachdev D, et al.",
+      "titulo": "Partial Meniscectomy Yields Comparable Outcomes and Failure Rates to Meniscal Repair for Horizontal Cleavage Tears, With Fewer Complication Rates but Greater Progression of Degenerative Changes.",
+      "revista": "Arthroscopy",
+      "ano": 2025,
+      "tipo": "Revisão sistemática",
+      "pmid": "39426762",
+      "doi": "10.1016/j.arthro.2024.10.009",
+      "resumoPt": "Dezoito estudos, 833 doentes com roturas horizontais. Sutura e meniscectomia parcial deram resultados clínicos e taxas de falha semelhantes; a sutura teve mais complicações, e a meniscectomia mais progressão do desgaste no compartimento operado."
+    },
+    {
+      "id": "beaufils2017esska",
+      "autores": "Beaufils P, Becker R, Kopf S, Englund M, Verdonk R, Ollivier M, et al.",
+      "titulo": "Surgical management of degenerative meniscus lesions: the 2016 ESSKA meniscus consensus.",
+      "revista": "Knee Surgery, Sports Traumatology, Arthroscopy",
+      "ano": 2017,
+      "tipo": "Consenso de peritos",
+      "pmid": "28210788",
+      "doi": "10.1007/s00167-016-4407-4",
+      "resumoPt": "Consenso europeu (84 cirurgiões e investigadores de 22 países) sobre lesões degenerativas do menisco, sem traumatismo, depois dos 35 anos. A meniscectomia artroscópica não deve ser o primeiro tratamento; só se considera se o tratamento conservador não resultar."
     }
   ],
   "faq": [
@@ -191,6 +235,21 @@
         "schweizer2023falencia",
         "farinelli2024medial",
         "kopf2020esska"
+      ]
+    },
+    {
+      "pergunta": "O meu menisco pode ser reparado?",
+      "resposta": "Depende sobretudo da biologia, não da técnica. Para a sutura resultar, a rotura tem de cicatrizar — e isso é mais provável quando está na periferia do menisco (onde há sangue), é recente, o tecido é de boa qualidade e o doente é jovem. O menisco externo (lateral) cicatriza melhor do que o interno (medial), e perdê-lo tem mais consequências, por isso insiste-se ainda mais em preservá-lo. As roturas longitudinais periféricas, em asa de balde, radiais completas e da raiz são hoje frequentemente reparadas; nas horizontais a decisão é individual; as roturas em retalho, complexas e degenerativas raramente têm condições para cicatrizar, e nas degenerativas o primeiro tratamento é conservador. A decisão final é tomada caso a caso — muitas vezes só durante a artroscopia, olhando para a rotura e para o tecido.",
+      "refs": [
+        "schweizer2023falencia",
+        "farinelli2024medial",
+        "gerritsen2022zonas",
+        "costa2022alcabalde",
+        "borim2026radial",
+        "krivicich2022raiz",
+        "allende2025horizontal",
+        "beaufils2017esska",
+        "papalia2011quantidade"
       ]
     }
   ]
